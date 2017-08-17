@@ -25,3 +25,14 @@ mkdir /tmp/wordpress/wp-content/upgrade
 ```
 cp -a /tmp/wordpress/. /var/www/MyDomain
 ```
+Conforme o user utilizado
+
+chown -R sammy:www-data /var/www
+
+find /var/www/ -type d -exec chmod g+s {} \;
+chmod g+w /var/www/MyDomain/wp-content/
+chmod -R g+w /var/www/MyDomain/wp-content/themes
+chmod -R g+w /var/www/MyDomain/wp-content/plugins
+```
+
+See rest at section "Setting up the WordPress Configuration File"
