@@ -36,3 +36,5 @@ chmod -R g+w /var/www/MyDomain/wp-content/plugins
 ```
 
 See rest at section "Setting up the WordPress Configuration File"
+
+PS: vale a pena usar https://api.wordpress.org/secret-key/1.1/salt/
